@@ -2,7 +2,7 @@
 
 [![Deploy Website](https://github.com/ayushrajdev9-dev/open-arsenal/actions/workflows/pages.yml/badge.svg)](https://github.com/ayushrajdev9-dev/open-arsenal/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/tools-82-amber.svg)](https://ayushrajdev9-dev.github.io/open-arsenal/)
+[![Entries](https://img.shields.io/badge/tools-89-amber.svg)](https://ayushrajdev9-dev.github.io/open-arsenal/)
 
 > **Made by [Ayush Rajdev](https://github.com/ayushrajdev9-dev)** · Founder & CEO @ A2Cloud
 
@@ -17,8 +17,8 @@ Browse the interactive searchable web app with personal bookmarks and one-click 
 - [MCP Servers & Infra](#mcp-servers-infra) (8)
 - [Local AI & Inference](#local-ai-inference) (8)
 - [Cybersecurity & AppSec](#cybersecurity-appsec) (10)
-- [Terminals & Dev CLIs](#terminals-dev-clis) (11)
-- [UI, Frontend & 3D](#ui-frontend-3d) (8)
+- [Terminals & Dev CLIs](#terminals-dev-clis) (14)
+- [UI, Frontend & 3D](#ui-frontend-3d) (12)
 - [Game Dev, Art & Audio](#game-dev-art-audio) (7)
 - [Free Cloud & Databases](#free-cloud-databases) (8)
 - [Docs, Media & Utilities](#docs-media-utilities) (8)
@@ -106,6 +106,9 @@ Browse the interactive searchable web app with personal bookmarks and one-click 
 | **[envlint](https://github.com/ayushrajdev9-dev/envlint)** | Zero-dependency .env contract validator and .env.example drift checker for CI and Docker. | Open Source |
 | **[portdoc](https://github.com/ayushrajdev9-dev/portdoc)** | Instant local listening port and PID inspector with safe --dry-run process cleanup. | Open Source |
 | **[cmdexplain](https://github.com/ayushrajdev9-dev/cmdexplain)** | Offline shell command risk scorer and flag explainer before hitting Enter. | Open Source |
+| **[uv](https://github.com/astral-sh/uv)** | Extremely fast Python package and project manager written in Rust. | Open Source |
+| **[Ruff](https://github.com/astral-sh/ruff)** | Blazing-fast Python linter and code formatter written in Rust. | Open Source |
+| **[Bun](https://bun.sh/)** | All-in-one fast JavaScript runtime, bundler, test runner, and package manager. | Open Source |
 
 ## UI, Frontend & 3D
 
@@ -119,6 +122,10 @@ Browse the interactive searchable web app with personal bookmarks and one-click 
 | **[Three.js](https://threejs.org/)** | Standard WebGL and WebGPU 3D graphics library for the browser. | Open Source |
 | **[React Three Fiber](https://github.com/pmndrs/react-three-fiber)** | Declarative React renderer for Three.js with ecosystem helpers via Drei. | Open Source |
 | **[p5.js](https://p5js.org/)** | Expressive JavaScript library for creative coding, generative art, and visual sketches. | Open Source |
+| **[Playwright](https://playwright.dev/)** | Reliable end-to-end browser testing and automation across Chromium, Firefox, and WebKit. | Open Source |
+| **[Vitest](https://vitest.dev/)** | Fast Vite-native unit test framework with Jest-compatible APIs. | Open Source |
+| **[Astro](https://astro.build/)** | Content-focused web framework shipping zero JavaScript by default. | Open Source |
+| **[esbuild](https://esbuild.github.io/)** | Extremely fast JavaScript and TypeScript bundler written in Go. | Open Source |
 
 ## Game Dev, Art & Audio
 

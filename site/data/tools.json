@@ -1150,6 +1150,92 @@
         "Local"
       ],
       "cmd": "npm install -D esbuild"
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "category": "cloud",
+      "url": "https://caddyserver.com/",
+      "summary": "Modern web server and reverse proxy with automatic HTTPS out of the box.",
+      "pricing": "Open Source",
+      "tags": [
+        "CLI",
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "category": "cloud",
+      "url": "https://www.sqlite.org/",
+      "summary": "Self-contained, zero-configuration, serverless SQL database engine.",
+      "pricing": "Open Source",
+      "tags": [
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "cloud",
+      "url": "https://www.postgresql.org/",
+      "summary": "Rock-solid open-source relational database trusted for production workloads.",
+      "pricing": "Open Source",
+      "tags": [
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "category": "cloud",
+      "url": "https://grafana.com/oss/",
+      "summary": "Open-source observability platform for dashboards, logs, metrics, and alerts.",
+      "pricing": "Open Source",
+      "tags": [
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "category": "cloud",
+      "url": "https://prometheus.io/",
+      "summary": "Open-source systems monitoring and time-series alerting toolkit.",
+      "pricing": "Open Source",
+      "tags": [
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "docker",
+      "name": "Docker Engine",
+      "category": "cloud",
+      "url": "https://docs.docker.com/engine/",
+      "summary": "Standard open-source container runtime for reproducible builds and deployments.",
+      "pricing": "Open Source",
+      "tags": [
+        "CLI",
+        "Local"
+      ],
+      "cmd": ""
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale Free",
+      "category": "cloud",
+      "url": "https://tailscale.com/pricing",
+      "summary": "Zero-config WireGuard mesh VPN connecting personal devices securely for free.",
+      "pricing": "Free Tier",
+      "tags": [
+        "Local"
+      ],
+      "cmd": ""
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [![Deploy Website](https://github.com/ayushrajdev9-dev/open-arsenal/actions/workflows/pages.yml/badge.svg)](https://github.com/ayushrajdev9-dev/open-arsenal/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/tools-89-amber.svg)](https://ayushrajdev9-dev.github.io/open-arsenal/)
+[![Entries](https://img.shields.io/badge/tools-96-amber.svg)](https://ayushrajdev9-dev.github.io/open-arsenal/)
 
 > **Made by [Ayush Rajdev](https://github.com/ayushrajdev9-dev)** · Founder & CEO @ A2Cloud
 
@@ -20,7 +20,7 @@ Browse the interactive searchable web app with personal bookmarks and one-click 
 - [Terminals & Dev CLIs](#terminals-dev-clis) (14)
 - [UI, Frontend & 3D](#ui-frontend-3d) (12)
 - [Game Dev, Art & Audio](#game-dev-art-audio) (7)
-- [Free Cloud & Databases](#free-cloud-databases) (8)
+- [Free Cloud & Databases](#free-cloud-databases) (15)
 - [Docs, Media & Utilities](#docs-media-utilities) (8)
 
 - [Contribute a Tool](#contribute-a-tool)
@@ -151,6 +151,13 @@ Browse the interactive searchable web app with personal bookmarks and one-click 
 | **[Neon Postgres](https://neon.tech/)** | Serverless Postgres with database branching and a permanent free starter tier. | Free Tier |
 | **[Turso](https://turso.tech/)** | Edge-replicated SQLite (libSQL) database built for low-latency apps with a free tier. | Open Source |
 | **[Oracle Always Free](https://www.oracle.com/cloud/free/)** | Generous free-forever ARM and AMD VPS instances for self-hosting and homelabs. | Free Tier |
+| **[Caddy](https://caddyserver.com/)** | Modern web server and reverse proxy with automatic HTTPS out of the box. | Open Source |
+| **[SQLite](https://www.sqlite.org/)** | Self-contained, zero-configuration, serverless SQL database engine. | Open Source |
+| **[PostgreSQL](https://www.postgresql.org/)** | Rock-solid open-source relational database trusted for production workloads. | Open Source |
+| **[Grafana](https://grafana.com/oss/)** | Open-source observability platform for dashboards, logs, metrics, and alerts. | Open Source |
+| **[Prometheus](https://prometheus.io/)** | Open-source systems monitoring and time-series alerting toolkit. | Open Source |
+| **[Docker Engine](https://docs.docker.com/engine/)** | Standard open-source container runtime for reproducible builds and deployments. | Open Source |
+| **[Tailscale Free](https://tailscale.com/pricing)** | Zero-config WireGuard mesh VPN connecting personal devices securely for free. | Free Tier |
 
 ## Docs, Media & Utilities
 

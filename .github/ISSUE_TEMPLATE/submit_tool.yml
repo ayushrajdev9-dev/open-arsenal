@@ -1,0 +1,49 @@
+name: Submit a free tool
+description: Suggest a free or open-source tool, skill, MCP server, or resource
+labels: ["submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI Coding Agents
+        - Agent Skills
+        - MCP Servers & Infra
+        - Local AI & Inference
+        - Cybersecurity & AppSec
+        - Terminals & Dev CLIs
+        - UI, Frontend & 3D
+        - Game Dev, Art & Audio
+        - Free Cloud & Databases
+        - Docs, Media & Utilities
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-sentence description
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - Open Source
+        - Free Tier
+    validations:
+      required: true

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayushrajdev9-dev.github.io/open-arsenal/sitemap.xml

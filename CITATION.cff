@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite Open Arsenal if referenced in research or developer guides."
+title: "Open Arsenal"
+authors:
+  - given-names: "Ayush"
+    family-names: "Rajdev"
+version: 0.1.0
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/ayushrajdev9-dev/open-arsenal"
+url: "https://ayushrajdev9-dev.github.io/open-arsenal/"
